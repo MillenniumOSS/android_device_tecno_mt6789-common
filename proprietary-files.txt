@@ -512,28 +512,6 @@ vendor/lib64/vendor.mediatek.hardware.camera.security@1.0.so
 vendor/bin/mt6789/dumpfaultd.mt6789;SYMLINK=vendor/bin/dumpfaultd.mt6789
 vendor/bin/mt6789/jpegtool;SYMLINK=vendor/bin/jpegtool
 vendor/lib64/mt6789/libImageEval.so;SYMLINK=vendor/lib64/libImageEval.so
-vendor/lib64/mt6789/libTranASD.so;SYMLINK=vendor/lib64/libTranASD.so
-vendor/lib64/mt6789/libTranArcFilter.so;SYMLINK=vendor/lib64/libTranArcFilter.so
-vendor/lib64/mt6789/libTranArcFlashNew.so;SYMLINK=vendor/lib64/libTranArcFlashNew.so
-vendor/lib64/mt6789/libTranArcHDR.so;SYMLINK=vendor/lib64/libTranArcHDR.so
-vendor/lib64/mt6789/libTranArcLLHDR.so;SYMLINK=vendor/lib64/libTranArcLLHDR.so
-vendor/lib64/mt6789/libTranArcLowLight.so;SYMLINK=vendor/lib64/libTranArcLowLight.so
-vendor/lib64/mt6789/libTranArcNightHawk.so;SYMLINK=vendor/lib64/libTranArcNightHawk.so
-vendor/lib64/mt6789/libTranBefMakeup.so;SYMLINK=vendor/lib64/libTranBefMakeup.so
-vendor/lib64/mt6789/libTranDenoise.so;SYMLINK=vendor/lib64/libTranDenoise.so
-vendor/lib64/mt6789/libTranExtImgProc.so;SYMLINK=vendor/lib64/libTranExtImgProc.so
-vendor/lib64/mt6789/libTranEyeDetect.so;SYMLINK=vendor/lib64/libTranEyeDetect.so
-vendor/lib64/mt6789/libTranFaceBeauty.so;SYMLINK=vendor/lib64/libTranFaceBeauty.so
-vendor/lib64/mt6789/libTranGenderDetect.so;SYMLINK=vendor/lib64/libTranGenderDetect.so
-vendor/lib64/mt6789/libTranHumanLight.so;SYMLINK=vendor/lib64/libTranHumanLight.so
-vendor/lib64/mt6789/libTranPlatHW.so;SYMLINK=vendor/lib64/libTranPlatHW.so
-vendor/lib64/mt6789/libTranSTPRRepair.so;SYMLINK=vendor/lib64/libTranSTPRRepair.so
-vendor/lib64/mt6789/libTranSTSingleBlur.so;SYMLINK=vendor/lib64/libTranSTSingleBlur.so
-vendor/lib64/mt6789/libTranSlimBody.so;SYMLINK=vendor/lib64/libTranSlimBody.so
-vendor/lib64/mt6789/libTranSmartDetection.so;SYMLINK=vendor/lib64/libTranSmartDetection.so
-vendor/lib64/mt6789/libTranStSuperResolution.so;SYMLINK=vendor/lib64/libTranStSuperResolution.so
-vendor/lib64/mt6789/libTran_Log.so;SYMLINK=vendor/lib64/libTran_Log.so
-vendor/lib64/mt6789/libTran_mtkPowerAPI.so;SYMLINK=vendor/lib64/libTran_mtkPowerAPI.so
 vendor/lib64/mt6789/libWaterMarkProc.so;SYMLINK=vendor/lib64/libWaterMarkProc.so
 vendor/lib64/mt6789/lib_sr_indep_ocl.so;SYMLINK=vendor/lib64/lib_sr_indep_ocl.so
 vendor/lib64/mt6789/libaaa_ltm.so;SYMLINK=vendor/lib64/libaaa_ltm.so
@@ -577,8 +555,6 @@ vendor/lib64/mt6789/libtf_asd_lib.so;SYMLINK=vendor/lib64/libtf_asd_lib.so
 vendor/lib64/mt6789/libtflite_native_gainference.so;SYMLINK=vendor/lib64/libtflite_native_gainference.so
 vendor/lib64/mt6789/libtflite_native_inference.so;SYMLINK=vendor/lib64/libtflite_native_inference.so
 vendor/lib64/mt6789/libtflite_native_seginference.so;SYMLINK=vendor/lib64/libtflite_native_seginference.so
-vendor/lib64/mt6789/libtranssion_beauty.so;SYMLINK=vendor/lib64/libtranssion_beauty.so
-vendor/lib64/mt6789/libtranssion_bodybeauty.so;SYMLINK=vendor/lib64/libtranssion_bodybeauty.so
 vendor/lib64/mt6789/libvainr_model.so;SYMLINK=vendor/lib64/libvainr_model.so
 vendor/lib64/lib3a.ae.pipe.so
 vendor/lib64/libBasicModule.so
@@ -611,7 +587,6 @@ vendor/etc/anc_siq/siq_ocl_cache_s5kjn1_17201715_back_g97
 vendor/etc/anc_siq/siq_params_s5kjn1_17201715_back_g97.bin
 vendor/etc/anc_siq/superiq_model_s5kjn1_17201715_back_g97
 vendor/etc/cam3atms_profiles.xml
-vendor/etc/tran_camprofiles.xml
 
 # Connectivity
 vendor/bin/wmt_launcher
