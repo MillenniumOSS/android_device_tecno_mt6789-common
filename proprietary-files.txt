@@ -1092,5 +1092,3 @@ vendor/lib64/libifcutils_mtk.so
 vendor/etc/init/init.connfem.rc
 vendor/etc/init/init.wlan_drv.rc
 vendor/etc/wfd_source_capability.csv
-vendor/lib64/libwifi-hal.so:vendor/lib64/libwifi-hal-mtk.so
-
